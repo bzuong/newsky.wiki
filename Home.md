@@ -4,7 +4,7 @@ Tiếng Anh là một công cụ không thể thiếu trên con đường hội 
 
 learnEnglish
 
-Chúng ta có thể nêu lên vô vàn nguyên nhân nhưng ít ai để ý đến một điểm rất quan trọng, gần như là then chốt của vấn đề là: Quan điểm dạy và học tiếng Anh phù hợp với người học. [Trung Tâm Ngoại Ngữ NewSky](http://newsky.edu.vn/) mời các bạn tìm hiểu các bước để học Tiếng Anh giao tiếp tốt sau đây:
+Chúng ta có thể nêu lên vô vàn nguyên nhân nhưng ít ai để ý đến một điểm rất quan trọng, gần như là then chốt của vấn đề là: Quan điểm dạy và học tiếng Anh phù hợp với người học. [Trung Tâm Ngoại Ngữ](http://newsky.edu.vn/) NewSky mời các bạn tìm hiểu các bước để học Tiếng Anh giao tiếp tốt sau đây:
 
 1. Xác định mục đích rõ ràng
 
