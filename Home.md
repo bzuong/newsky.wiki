@@ -43,4 +43,4 @@ Học [giao tiếp tiếng Anh](http://newsky.edu.vn/tieng-anh-nguoi-lon/anh-van
 7. Giáo viên và niềm đam mê
 Để giao tiếp tốt, các bạn sẽ phải chịu trách nhiệm cho các kiến thức rất sơ đẳng như phát âm từ những nền tảng như Alphabet, numbers, time,…. Giảng viên tốt không phải là người truyền đạt hết cho các bạn tất cả kiến thức tiếng Anh, mà là làm cho các bạn biết đâu là con đường học tiếng Anh giao tiếp tốt nhất, chỉ dạy và hướng dẫn cho các bạn xây dựng được nền tảng thật vững chắc, để từ đó bạn có thể xây dựng tiếng Anh cho chính bản thân mình. Nhiệm vụ của giáo viên là tập trung sáng tạo làm cho lớp học sinh động, tạo điều kiện và cơ hội cho chúng ta thực hành giao tiếp nhiều nhất, giáo viên tốt, vui vẻ sẽ làm cho các bạn vui và yêu tiếng Anh hơn, đó là điều cực kỳ quan trọng, vì các bạn chỉ có thể giỏi được nếu các bạn thực sự đam mê nó. Vì vậy giáo viên tiếng Anh thực sự đối với các bạn là điều cực kỳ quan trọng.
 
- Tìm hiểu thêm về cách HỌC [TIẾNG ANH GIAO TIẾP](http://newsky.edu.vn/tieng-anh-cho-nguoi-lon/lop-nghe-noi-anh-van/)
+ Tìm hiểu thêm về cách HỌC [NGHE NÓI TIẾNG ANH](http://newsky.edu.vn/tieng-anh-cho-nguoi-lon/lop-nghe-noi-anh-van/)
